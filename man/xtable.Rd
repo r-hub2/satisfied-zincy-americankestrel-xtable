@@ -296,6 +296,7 @@ addtorow$command <- c('\\vspace{2mm} \n', '\\vspace{10mm} \n')
 print(xres, add.to.row = addtorow, include.rownames = FALSE,
       include.colnames = TRUE, only.contents = TRUE,
       hline.after = c(0, 0, 9, 9))
+
 ## Demonstrate include.rownames, include.colnames,
 ## only.contents and add.to.row arguments in Rweave files
 
@@ -350,6 +351,7 @@ print(tli.table, booktabs = TRUE,
 print(tli.table, booktabs = TRUE, add.to.row = list(pos = list(2),
   command = c("youhou\n")), tabular.environment = "longtable")
 
-}
 
+
+}
 \keyword{file}

@@ -1,16 +1,12 @@
 ### Test of feature request #2168 implementation
 ### Enables use of margintable floating environment
 ### DJS, 17/08/2012
-##library(testthat)
-##library(withr)
 library(xtable)
 x <- matrix(rnorm(6), ncol = 2)
-x.small <- xtable(x, label = "tabsmall", caption = "A margin table")
-print(x.small,
-      floating.environment = "margintable",
+x.small <- xtable(x, label='tabsmall', caption = 'A margin table')
+print(x.small, floating.environment = 'margintable',
       table.environments = "",
       table.placement = NULL)
-
 ## % latex table generated in R 2.15.0 by xtable 1.7-1 package
 ## % Fri Aug 17 01:42:42 2012
 ## \begin{margintable}
@@ -27,12 +23,8 @@ print(x.small,
 ## \caption{A margin table}
 ## \label{tabsmall}
 ## \end{margintable}
-
-print(x.small,
-      floating.environment = "margintable",
-      table.environments = "",
-      table.placement = NULL)
-
+print(x.small, floating.environment = 'margintable',
+      table.environments = "")
 ## % latex table generated in R 2.15.0 by xtable 1.7-1 package
 ## % Fri Aug 17 01:42:46 2012
 ## \begin{margintable}
